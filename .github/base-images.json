@@ -3,12 +3,12 @@
   "series": {
     "11.8": {
       "ref": "docker.io/library/mariadb:11.8",
-      "digest": "sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24",
+      "digest": "sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8",
       "note": "previous LTS; maintain until upstream EOL 2028-06"
     },
     "12.3": {
       "ref": "docker.io/library/mariadb:12.3",
-      "digest": "sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba",
+      "digest": "sha256:b34e1f2b9d369e43e98f3345357ad009bbbe05ccba97c83f1ee616b6f614d021",
       "note": "current LTS; tracked by :latest and :lts"
     }
   }
